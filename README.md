@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/37073483/README.md)
 # GMD-API
 
 A Geode mod for working with [GMD files](https://fileinfo.com/extension/gmd).
